@@ -1,0 +1,6 @@
+{
+  "name": "Vitalia",
+  "description": "A visual-first healthy lifestyle and daily goal tracker for hydration, movement, nourishment, sleep, and mindfulness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Vitalia</string>
+    <string name="nav_today">Today</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_insights">Nourish</string>
+    <string name="vitality_score_title">Vitality</string>
+    <string name="cd_vitality_hero">Morning wellness terrace banner</string>
+    <string name="cd_movement_card">Outdoor morning fitness scene</string>
+    <string name="cd_nourish_card">Colorful healthy meal bowl</string>
+    <string name="cd_mindful_card">Calm meditation and rest sanctuary</string>
+    <string name="cd_open_targets">Daily targets and appearance</string>
+    <string name="cd_add_goal">Create new life goal</string>
+    <string name="cd_increment_goal">Increment goal progress</string>
+    <string name="cd_toggle_goal">Toggle goal completion</string>
+    <string name="cd_delete_goal">Delete goal</string>
+</resources>
